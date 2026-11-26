@@ -1,0 +1,92 @@
+# 外置中国道路交通安全法规场景与扣分规则（零硬编码）
+version = 1
+
+[[scenarios]]
+id = "night-passing-meeting"
+title_zh = "夜间与对向来车会车（科目三灯光）"
+title_en = "Nighttime Oncoming Vehicle Meeting (Headlights)"
+law_ref = "《道路交通安全法实施条例》第四十八条"
+deduct_points = 100
+signal = "green"
+gesture = "none"
+pedestrian_on_crosswalk = false
+expected_action = "proceed"
+required_low_beam = true
+forbid_high_beam = true
+required_hazard = false
+required_left_turn = false
+required_right_turn = false
+explanation_zh = "夜间会车距对向来车 150 米以外应改用近光灯，严禁开启远光灯。"
+explanation_en = "Switch to low beam when meeting an oncoming vehicle at night; high beam is strictly prohibited."
+
+[[scenarios]]
+id = "police-stop-over-green"
+title_zh = "绿灯但交警做出停止手势"
+title_en = "Green Light Overridden by Police Stop Gesture"
+law_ref = "《道路交通安全法》第三十八条"
+deduct_points = 100
+signal = "green"
+gesture = "stop"
+pedestrian_on_crosswalk = false
+expected_action = "stop"
+required_low_beam = false
+forbid_high_beam = false
+required_hazard = false
+required_left_turn = false
+required_right_turn = false
+explanation_zh = "遇有交通警察现场指挥时，应当按照交通警察的指挥通行（交警手势优先于信号灯）。"
+explanation_en = "Traffic police hand signals override traffic lights; you must stop before the stop line."
+
+[[scenarios]]
+id = "crosswalk-yield-pedestrian"
+title_zh = "绿灯直行遇人行横道行人正在通过"
+title_en = "Yield to Pedestrian on Crosswalk"
+law_ref = "《道路交通安全法》第四十七条"
+deduct_points = 100
+signal = "green"
+gesture = "none"
+pedestrian_on_crosswalk = true
+expected_action = "yield_stop"
+required_low_beam = false
+forbid_high_beam = false
+required_hazard = false
+required_left_turn = false
+required_right_turn = false
+explanation_zh = "机动车行经人行横道时，应当减速行驶；遇行人正在通过人行横道，应当停车让行。"
+explanation_en = "Slow down approaching a crosswalk and come to a full stop to yield to crossing pedestrians."
+
+[[scenarios]]
+id = "police-left-turn"
+title_zh = "交警示意左转弯信号"
+title_en = "Police Left Turn Signal"
+law_ref = "《道路交通安全法实施条例》第三十八条"
+deduct_points = 100
+signal = "red"
+gesture = "left_turn"
+pedestrian_on_crosswalk = false
+expected_action = "turn_left"
+required_low_beam = false
+forbid_high_beam = false
+required_hazard = false
+required_left_turn = true
+required_right_turn = false
+explanation_zh = "交警左转弯手势下，应开启左转向灯并在确保安全后左转通过路口。"
+explanation_en = "Activate the left turn signal and proceed left safely per the officer's left-turn gesture."
+
+[[scenarios]]
+id = "emergency-pull-over"
+title_zh = "交警示意靠边停车（故障/临检）"
+title_en = "Police Pull Over Signal"
+law_ref = "《道路交通安全法实施条例》第六十条"
+deduct_points = 100
+signal = "green"
+gesture = "pull_over"
+pedestrian_on_crosswalk = false
+expected_action = "pull_over"
+required_low_beam = false
+forbid_high_beam = false
+required_hazard = true
+required_left_turn = false
+required_right_turn = true
+explanation_zh = "遇靠边停车手势，应开启右转向灯安全靠边停车，必要时开启危险报警闪光灯并拉紧驻车制动。"
+explanation_en = "Signal right, pull over safely, engage parking brake, and turn on hazard lights when stopping."

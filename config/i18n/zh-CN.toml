@@ -1,0 +1,10 @@
+[meta]
+locale = "zh-CN"
+
+[ui]
+app_title = "Lyco Drive · 3D 驾照交规互动模拟器"
+score_label = "当前成绩"
+pass_status = "判定通过"
+fail_status = "违规扣分"
+submit_action = "提交操作判定"
+next_scenario = "下一题场景"

@@ -1,0 +1,15 @@
+[package]
+name = "lyco-drive-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "no_std + alloc pure Chinese traffic-law, cockpit, police-gesture, and exam scoring core"
+
+[features]
+default = []
+std = ["serde/std", "thiserror/std"]
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,10 @@
+[meta]
+locale = "en-US"
+
+[ui]
+app_title = "Lyco Drive · 3D Traffic Law & License Simulator"
+score_label = "Score"
+pass_status = "Passed"
+fail_status = "Violation Deducted"
+submit_action = "Evaluate Action"
+next_scenario = "Next Scenario"

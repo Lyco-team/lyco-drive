@@ -1,0 +1,58 @@
+# 中国公安部标准 8 种交通警察指挥手势定义（外置 TOML）
+version = 1
+
+[[gestures]]
+id = "stop"
+name_zh = "停止信号"
+name_en = "Stop Signal"
+meaning_zh = "左臂向前上方直伸，掌心向前，不准前方车辆通行。"
+meaning_en = "Left arm raised straight forward, palm facing forward; oncoming traffic must stop."
+
+[[gestures]]
+id = "straight"
+name_zh = "直行信号"
+name_en = "Go Straight Signal"
+meaning_zh = "左臂向左平伸，右臂向右平伸后向左摆动，准许右方直行车辆通行。"
+meaning_en = "Arms extended horizontally with right arm sweeping across; straight traffic may proceed."
+
+[[gestures]]
+id = "left_turn"
+name_zh = "左转弯信号"
+name_en = "Left Turn Signal"
+meaning_zh = "右臂向前平伸，左臂与手掌平直向右前方摆动，准许车辆左转弯。"
+meaning_en = "Right arm forward, left arm sweeping right-forward; vehicles may turn left."
+
+[[gestures]]
+id = "left_wait"
+name_zh = "左转弯待转信号"
+name_en = "Left Turn Waiting Signal"
+meaning_zh = "左臂向左下方平伸并上下摆动，准许左方左转弯车辆进入路口等待。"
+meaning_en = "Left arm angled downward swinging up and down; enter left-turn waiting zone."
+
+[[gestures]]
+id = "right_turn"
+name_zh = "右转弯信号"
+name_en = "Right Turn Signal"
+meaning_zh = "左臂向前平伸，右臂与手掌平直向左前方摆动，准许车辆右转弯。"
+meaning_en = "Left arm forward, right arm sweeping left-forward; vehicles may turn right."
+
+[[gestures]]
+id = "lane_change"
+name_zh = "变道信号"
+name_en = "Lane Change Signal"
+meaning_zh = "右臂向前平伸，掌心向左并向左水平摆动，示意车辆腾空指定车道。"
+meaning_en = "Right arm forward, palm left swinging horizontally; change lanes immediately."
+
+[[gestures]]
+id = "slow_down"
+name_zh = "减速慢行信号"
+name_en = "Slow Down Signal"
+meaning_zh = "右臂向右前方平伸，掌心向下上下摆动，示意车辆减速慢行。"
+meaning_en = "Right arm extended forward-right, palm down waving vertically; reduce speed."
+
+[[gestures]]
+id = "pull_over"
+name_zh = "示意车辆靠边停车信号"
+name_en = "Pull Over Signal"
+meaning_zh = "左臂向前上方直伸，右臂向前下方平伸并向左水平摆动，示意靠边停车。"
+meaning_en = "Left arm raised straight, right arm sweeping low across; pull over to the curb."
